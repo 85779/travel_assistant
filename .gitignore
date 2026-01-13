@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.coverage
+
+# FastAPI/DB
+backend/app.db
+backend/*.sqlite3
+backend/.env
+
+# Node/Vite
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Docker
+.docker/
+
